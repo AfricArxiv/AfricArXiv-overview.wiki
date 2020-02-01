@@ -1,5 +1,5 @@
-# Principles
-African Principles for Open Access in Scholarly Communication 
+# African Principles for Open Access in Scholarly Communication 
+
 - url: https://info.africarxiv.org/african-oa-principles/
 - [Sign the African OA Principles](https://info.africarxiv.org/african-oa-principles/) on our website
 - License: [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): Anyone can Share and Adapt the principles while giving appropriate credit (**the signatories**), provide a link to the principles, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. If change or add to the text of the principles, please distribute your contributions under the same license as the original. 
