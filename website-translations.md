@@ -4,7 +4,7 @@ The AfricArXiv website is auto-translated by GTranslate.io via a  wp plugin from
 
 Currently, we provide our content in the following languages:
 
-
+ --- | --- | --- | --- | ---
 Afrikaans | Arabic | Amarinth | Chichewa | English 
 French | German | Hausa | Hindi | Igbo 
 Malagasy| Portuguese | Sesotho |Somali |Sunda
