@@ -6,7 +6,6 @@ Currently, we provide our content in the following languages:
 
 
 Afrikaans | Arabic | Amarinth | Chichewa | English 
---- | --- | --- | --- | ---
 French | German | Hausa | Hindi | Igbo 
 Malagasy| Portuguese | Sesotho |Somali |Sunda
 Swahili | Xhosa | Yoruba | Zulu 
