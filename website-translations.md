@@ -44,6 +44,14 @@ Note: If you cannot see the modifications you have made after closing the edit i
 - Purple pencil icon represents human edited text, while green pencil icon represents automatic translation.
 - If the original text changes, the previous modification for that text will also be changed by automatic translation.
 
+## Dealing with numbers
+
+GTranslate uses XNUMX variable instead of all numbers in our edit interface. For example "10 cents" in your original text is represented as "XNUMX cents" in the edit interface, so if you translate "XNUMX cents" once, the same translation will be used for all similar phrases like "11 cents", "18 cents", etc. This helps to do less work.
+
+## Dealing with paragraphs (pencil with blue block icon)
+
+If the paragraph contains text formatting or other HTML elements you can edit it as a whole. On the edit interface you will see a pencil with blue block icon near each paragraph. Hovering on the pencil with blue block icon will highlight the whole paragraph to be edited and clicking on it will open a popup window where you can make modifications.
+
 ## Editing meta keywords, description and page title
 - click on the edit pencil icons on the top left corner of the edit interface to change page title, meta keywords and meta description.
 
